@@ -1,0 +1,625 @@
+[
+  {
+    "text":"Escribe un programa que solicite al usuario dos números enteros. El programa debe realizar la suma de ambos valores y mostrar el resultado en pantalla con un mensaje claro indicando la operación realizada.",
+    "level":"Nivel Fácil",
+    "author": "611-chavez"},
+  {
+    "text":"Crea un programa que pida al usuario un número entero y determine si es par o impar. Debe mostrar un mensaje indicando el número ingresado y el resultado de la evaluación.",
+    "level":"Nivel Fácil",
+    "author": "611-chavez"},
+  {
+    "text":"Desarrolla un programa que lea una temperatura en grados Celsius y la convierta a grados Fahrenheit usando la fórmula correspondiente. Muestra el valor original y el valor convertido.",
+    "level":"Nivel Fácil",
+    "author": "611-chavez"},
+  {
+    "text":"Escribe un programa que solicite la base y la altura de un triángulo y calcule su área. El programa debe validar que los valores sean positivos antes de realizar el cálculo.",
+    "level":"Nivel Fácil",
+    "author": "611-chavez"},
+  {
+    "text":"Crea un programa que muestre en pantalla todos los números del 1 al 50, indicando junto a cada número si es par o impar.",
+    "level":"Nivel Fácil",
+    "author": "611-chavez"},
+  {
+    "text":"Desarrolla un programa que pida un número entero al usuario y muestre su tabla de multiplicar del 1 al 10, con un formato claro y ordenado.",
+    "level":"Nivel Fácil",
+    "author": "611-chavez"},
+  {
+    "text":"Escribe un programa que solicite una palabra al usuario y muestre cuántos caracteres tiene, sin contar espacios en blanco.",
+    "level":"Nivel Fácil",
+    "author": "611-chavez"},
+  {
+    "text":"Crea un programa que pida una edad al usuario y determine si es mayor o menor de edad, mostrando un mensaje explicativo.",
+    "level":"Nivel Fácil",
+    "author": "611-chavez"},
+
+  {
+    "text":"Desarrolla un programa que solicite un número entero positivo y calcule su factorial. El programa debe mostrar el proceso y el resultado final.",
+    "level":"Nivel Intermedio",
+    "author": "611-chavez"},
+  {
+    "text":"Escribe un programa que pida un número entero N y genere los primeros N números de la serie Fibonacci, mostrándolos en orden.",
+    "level":"Nivel Intermedio",
+    "author": "611-chavez"},
+  {
+    "text":"Crea un programa que solicite una lista de números y determine cuál es el mayor y cuál es el menor, mostrando ambos resultados claramente.",
+    "level":"Nivel Intermedio",
+    "author": "611-chavez"},
+  {
+    "text":"Desarrolla un programa que reciba una cadena de texto y determine si es un palíndromo, ignorando mayúsculas, minúsculas y espacios.",
+    "level":"Nivel Intermedio",
+    "author": "611-chavez"},
+  {
+    "text":"Escribe un programa que pida una frase al usuario y cuente cuántas veces aparece cada vocal. El resultado debe mostrarse de forma detallada.",
+    "level":"Nivel Intermedio",
+    "author": "611-chavez"},
+  {
+    "text":"Crea un programa que solicite un número entero y determine si es primo. Debe explicar el resultado indicando por qué lo es o no.",
+    "level":"Nivel Intermedio",
+    "author": "611-chavez"},
+  {
+    "text":"Desarrolla un programa que reciba un arreglo de números y elimine los valores duplicados, mostrando el arreglo original y el resultado final.",
+    "level":"Nivel Intermedio",
+    "author": "611-chavez"},
+  {
+    "text":"Escribe un programa que pida una contraseña al usuario y valide que tenga al menos 8 caracteres, una letra y un número.",
+    "level":"Nivel Intermedio",
+    "author": "611-chavez"},
+
+  {
+    "text":"Implementa un programa que ordene un arreglo de números utilizando el algoritmo de ordenamiento burbuja. Muestra el arreglo antes y después del ordenamiento.",
+    "level":"Nivel Avanzado",
+    "author": "611-chavez"},
+  {
+    "text":"Desarrolla un programa que implemente una búsqueda binaria. El programa debe pedir un número a buscar y mostrar si fue encontrado y en qué posición.",
+    "level":"Nivel Avanzado",
+    "author": "611-chavez"},
+  {
+    "text":"Crea un programa que simule una pila (stack) con operaciones de insertar, eliminar y mostrar elementos.",
+    "level":"Nivel Avanzado",
+    "author": "611-chavez"},
+  {
+    "text":"Escribe un programa que simule una cola (queue) permitiendo agregar y retirar elementos, mostrando el estado de la cola en cada operación.",
+    "level":"Nivel Avanzado",
+    "author": "611-chavez"},
+  {
+    "text":"Desarrolla un programa que determine si los paréntesis, llaves y corchetes en una cadena están correctamente balanceados.",
+    "level":"Nivel Avanzado",
+    "author": "611-chavez"},
+  {
+    "text":"Implementa un programa que recorra una matriz bidimensional y calcule la suma de cada fila y cada columna.",
+    "level":"Nivel Avanzado",
+    "author": "611-chavez"},
+  {
+    "text":"Crea un programa que encuentre el elemento que más se repite en un arreglo y muestre cuántas veces aparece.",
+    "level":"Nivel Avanzado",
+    "author": "611-chavez"},
+  {
+    "text":"Desarrolla un programa que use recursividad para calcular la potencia de un número, sin utilizar operadores matemáticos avanzados.",
+    "level":"Nivel Avanzado",
+    "author": "611-chavez"},
+  {
+    "text": "Escribe un programa que solicite al usuario dos números enteros. El programa debe sumar ambos números y mostrar el resultado en un mensaje que indique claramente los valores ingresados y el resultado de la suma. Asegúrate de validar que los números sean realmente enteros antes de realizar la operación.",
+    "level": "Nivel Fácil",
+    "author": "611-chavez"},
+  {
+    "text": "Crea un programa que lea un número entero y determine si es par o impar. El programa debe mostrar un mensaje que indique el número ingresado y si es par o impar. Además, si el número es negativo, el programa debe avisar que está evaluando un número negativo.",
+    "level": "Nivel Fácil",
+    "author": "611-chavez"},
+  {
+    "text": "Desarrolla un programa que pida al usuario su nombre y su edad. Luego, debe imprimir un mensaje que diga 'Hola [nombre], el próximo año tendrás [edad+1] años'. Asegúrate de validar que la edad sea un número positivo y mostrar un mensaje de error si no lo es.",
+    "level": "Nivel Fácil",
+    "author": "611-chavez"},
+  {
+    "text": "Crea un programa que lea un número entero positivo N y muestre en pantalla los números del 1 hasta N. Para cada número, indica si es divisible por 3, por 5, por ambos o por ninguno. Por ejemplo, para 15, deberías mostrar claramente '3 divisible por 3', '5 divisible por 5', '15 divisible por 3 y 5'.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"},
+  {
+    "text": "Escribe un programa que pida al usuario una lista de números separados por comas. El programa debe calcular el promedio de los números, indicar cuál es el mayor y cuál es el menor, y mostrar un mensaje resumido como: 'El promedio es X, el mayor es Y y el menor es Z'.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"},
+  {
+    "text": "Desarrolla un programa que reciba una cadena de texto y cuente cuántas vocales tiene, mostrando el conteo de cada vocal por separado. El programa debe ignorar mayúsculas y minúsculas y mostrar un mensaje como: 'a: 3, e: 2, i: 1...'.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"},
+  {
+    "text": "Crea un programa que reciba un número entero y determine si es un número primo. Si no lo es, debe indicar los divisores exactos que tiene. Por ejemplo, si el usuario ingresa 12, el programa debe mostrar '12 no es primo, sus divisores son: 2, 3, 4, 6'.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"},
+  {
+    "text": "Escribe un programa que pida al usuario una palabra o frase y determine si es un palíndromo. El programa debe ignorar mayúsculas, minúsculas, espacios y signos de puntuación, y mostrar un mensaje indicando claramente si la palabra/frase es palíndroma o no.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"},
+  {
+    "text": "Desarrolla un programa que reciba un arreglo de números y elimine los elementos duplicados. Luego debe mostrar el arreglo original y el arreglo resultante sin duplicados, asegurándose de que el orden original de los primeros elementos se conserve.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"},
+  {
+    "text": "Crea un programa que pida una contraseña y valide que cumpla los siguientes criterios: tenga al menos 8 caracteres, contenga al menos una letra mayúscula, una letra minúscula, un número y un símbolo especial. El programa debe informar cuáles criterios se cumplen y cuáles no, y mostrar un mensaje final indicando si la contraseña es válida o inválida.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"},
+  {
+    "text": "Implementa un programa que ordene un arreglo de números utilizando el algoritmo de ordenamiento burbuja. Muestra el arreglo antes y después de ordenar, y explica paso a paso cómo se realizaron los intercambios para que el usuario pueda entender el proceso de ordenamiento.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"},
+  {
+    "text": "Escribe un programa que implemente una búsqueda binaria en un arreglo ordenado. El programa debe pedir al usuario un número y mostrar si fue encontrado o no, y en qué posición. Además, debe explicar el número de pasos o comparaciones realizadas durante la búsqueda.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"},
+  {
+    "text": "Crea un programa que simule una pila (stack) utilizando arreglos. El programa debe permitir al usuario insertar elementos, eliminar elementos y mostrar el estado actual de la pila después de cada operación. Además, debe mostrar un mensaje de error si se intenta eliminar un elemento de una pila vacía.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"},
+  {
+    "text": "Desarrolla un programa que simule una cola (queue) utilizando arreglos. El programa debe permitir al usuario agregar elementos, retirar elementos y mostrar el estado actual de la cola después de cada operación. Debe controlar los errores como intentar retirar un elemento de una cola vacía.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"},
+  {
+    "text": "Escribe un programa que reciba una cadena con paréntesis, llaves y corchetes y determine si están correctamente balanceados. Por ejemplo, '({[]})' es válido, pero '({[)]}' no lo es. El programa debe mostrar un mensaje explicativo del resultado y, en caso de error, indicar dónde está el desbalance.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"},
+  {
+    "text": "Crea un programa que reciba una matriz bidimensional de números y calcule la suma de cada fila y cada columna, mostrando los resultados en una tabla clara y ordenada. También debe indicar cuál fila y cuál columna tiene la mayor suma.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"},
+  {
+    "text": "Desarrolla un programa que reciba un arreglo de números y determine cuál es el número que más se repite y cuántas veces aparece. Si hay varios números con la misma frecuencia máxima, debe mostrar todos ellos con la cantidad de repeticiones.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"},
+  {
+    "text": "Crea un programa que reciba un número entero y utilice recursión para calcular su factorial. El programa debe mostrar paso a paso cómo se realiza la recursión, incluyendo los valores intermedios de cada llamada.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"},
+  {
+    "text": "Escribe un programa que simule un sistema de notas escolares. Debe pedir al usuario las notas de varias materias, calcular el promedio, indicar la materia con mayor nota, la de menor nota y mostrar un mensaje de aprobación si el promedio es mayor o igual a 6 o de reprobación si es menor.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"},
+  {
+    "text": "Desarrolla un programa que reciba una lista de palabras y las ordene alfabéticamente sin usar funciones de ordenamiento integradas. Debe mostrar la lista original y la lista ordenada paso a paso, explicando cómo se comparan las palabras y cómo se realiza cada intercambio.",
+    "level": "Nivel Avanzado"
+  },
+  {
+    "text": "Escribe un programa que pida al usuario tres números y determine cuál es el mayor. Debe mostrar un mensaje indicando los números ingresados y cuál es el mayor.",
+    "level": "Nivel Fácil",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Crea un programa que lea un número entero y muestre todos sus divisores. El programa debe indicar claramente cada divisor encontrado.",
+    "level": "Nivel Fácil",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Desarrolla un programa que pida un nombre al usuario y lo imprima al revés, mostrando el nombre original y el nombre invertido.",
+    "level": "Nivel Fácil",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Escribe un programa que pida al usuario su año de nacimiento y calcule su edad aproximada, mostrando un mensaje claro con el resultado.",
+    "level": "Nivel Fácil",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Crea un programa que lea un número entero y determine si es múltiplo de 3, 5 o ambos, mostrando un mensaje explicativo para cada caso.",
+    "level": "Nivel Fácil",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Desarrolla un programa que reciba una lista de palabras y cuente cuántas comienzan con cada letra del alfabeto, mostrando un resumen ordenado por letra.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Escribe un programa que lea un número entero N y calcule la suma de todos los números pares del 1 al N, mostrando el resultado y los números sumados.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Crea un programa que pida al usuario una cadena y cuente cuántas palabras tiene, mostrando el total de palabras encontradas.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Desarrolla un programa que lea una lista de números y calcule la mediana, mostrando también la lista ordenada y explicando cómo se obtiene la mediana.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Escribe un programa que pida al usuario un número y determine si es un número perfecto, mostrando un mensaje que explique por qué lo es o no.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Crea un programa que reciba una matriz 3x3 y calcule la suma de la diagonal principal y la diagonal secundaria, mostrando los resultados claramente.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Desarrolla un programa que genere un número aleatorio entre 1 y 100 y permita al usuario adivinarlo, indicando si cada intento es mayor o menor que el número generado hasta acertar.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Escribe un programa que implemente un sistema de registro de usuarios. Debe permitir agregar usuarios con nombre y edad, y luego listar todos los usuarios registrados con un formato claro.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Crea un programa que reciba una lista de números y devuelva un nuevo arreglo con los números ordenados de menor a mayor utilizando el algoritmo de selección.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Desarrolla un programa que reciba una cadena y cuente cuántas letras mayúsculas y minúsculas contiene, mostrando un mensaje con ambos resultados.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Escribe un programa que pida al usuario un número entero y genere un patrón de asteriscos en forma de pirámide de altura igual al número ingresado.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Crea un programa que reciba un arreglo de números y determine cuál es el segundo número más grande, mostrando un mensaje explicativo con el resultado.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Desarrolla un programa que implemente una función recursiva para invertir una cadena de texto y mostrar la cadena original y la invertida.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Escribe un programa que reciba un número entero y determine si es capicúa (igual de adelante hacia atrás que de atrás hacia adelante), mostrando un mensaje explicativo.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Crea un programa que genere una lista de 20 números aleatorios y luego filtre solo los números primos, mostrando los números originales y los primos encontrados.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Desarrolla un programa que pida al usuario un número entero y calcule la suma de sus dígitos, mostrando el proceso paso a paso y el resultado final.",
+    "level": "Nivel Fácil",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Crea un programa que reciba un número entero y muestre la secuencia de números desde 1 hasta ese número, pero reemplazando los múltiplos de 3 con 'Fizz', los múltiplos de 5 con 'Buzz' y los múltiplos de ambos con 'FizzBuzz'.",
+    "level": "Nivel Fácil",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Escribe un programa que pida al usuario dos palabras y determine si son anagramas, mostrando un mensaje explicativo con el resultado.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Desarrolla un programa que reciba una lista de números y calcule la desviación estándar, mostrando también el promedio y explicando los pasos del cálculo.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Crea un programa que pida al usuario un número entero y muestre su representación en binario, octal y hexadecimal, explicando cada conversión.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Escribe un programa que reciba una lista de palabras y las agrupe por longitud, mostrando cada grupo con las palabras correspondientes.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Desarrolla un programa que pida al usuario un número entero y determine si es un número armónico (la suma de los inversos de sus divisores es igual a 1), mostrando la lista de divisores y el cálculo paso a paso.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Crea un programa que reciba un arreglo de números y genere un nuevo arreglo con los números en orden inverso, mostrando ambos arreglos y explicando el proceso.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Escribe un programa que pida al usuario una fecha (día, mes y año) y determine si es válida considerando los años bisiestos, mostrando un mensaje explicativo.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Desarrolla un programa que genere la tabla de multiplicar de un número ingresado por el usuario hasta el 12, mostrando cada línea con un mensaje claro indicando la operación.",
+    "level": "Nivel Fácil",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Crea un programa que reciba un número entero y genere un triángulo de números donde cada fila contiene números consecutivos hasta esa fila, mostrando un ejemplo claro de la estructura.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Escribe un programa que simule un sistema bancario simple: permitir depósitos, retiros y mostrar el saldo actual, mostrando mensajes claros de cada operación y controlando errores como saldo insuficiente.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Desarrolla un programa que reciba una lista de nombres y los ordene por longitud de menor a mayor, mostrando la lista original y la lista ordenada paso a paso.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Crea un programa que reciba un número entero y genere su factorial usando recursión, mostrando cada llamada recursiva y el resultado final.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Escribe un programa que pida al usuario un número y genere un patrón de asteriscos en forma de diamante, mostrando claramente la estructura paso a paso.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Desarrolla un programa que reciba una lista de números y muestre cuáles son números perfectos, explicando qué hace que un número sea perfecto.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Crea un programa que pida al usuario un número N y genere la serie de Fibonacci hasta N, mostrando cada término y explicando cómo se calcula.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Escribe un programa que reciba una cadena de texto y determine cuántas letras, dígitos y caracteres especiales contiene, mostrando un resumen claro.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Desarrolla un programa que simule un dado virtual. El usuario puede lanzar el dado varias veces y el programa mostrará cada resultado y un resumen de los resultados obtenidos.",
+    "level": "Nivel Fácil",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Crea un programa que reciba una lista de números y elimine los números negativos, mostrando la lista original y la lista filtrada.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Escribe un programa que pida al usuario una cadena y muestre la misma cadena sin las vocales, mostrando la cadena original y la modificada.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Desarrolla un programa que reciba una matriz de números y calcule la suma de cada fila, cada columna y la suma total de todos los elementos, mostrando los resultados en un formato claro.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Crea un programa que reciba un número entero y determine si es un número feliz (un número que eventualmente llega a 1 cuando se reemplaza por la suma de los cuadrados de sus dígitos), mostrando el proceso paso a paso.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Escribe un programa que reciba un arreglo de números y calcule la media, mediana y moda, mostrando un resumen completo y explicativo.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Desarrolla un programa que pida al usuario un número N y genere todos los números primos hasta N, mostrando el resultado en orden y explicando cómo se identifican los primos.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Crea un programa que reciba una cadena de texto y muestre cuántas palabras tienen más de 5 letras, mostrando también un listado de esas palabras.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Escribe un programa que genere un patrón de números en forma de pirámide invertida según un número ingresado por el usuario, mostrando cada línea de manera clara.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Desarrolla un programa que simule un cajero automático con opciones de retirar, depositar y consultar saldo, mostrando mensajes claros y controlando errores como saldo insuficiente.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Crea un programa que reciba una lista de números y muestre el promedio, el mayor y el menor valor, explicando cada cálculo paso a paso.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Escribe un programa que reciba un número y genere un patrón de asteriscos en forma de cuadrado, mostrando claramente la estructura de filas y columnas.",
+    "level": "Nivel Fácil",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Desarrolla un programa que simule un juego de adivinanza donde el usuario debe encontrar un número aleatorio entre 1 y 50, mostrando pistas de mayor o menor en cada intento.",
+    "level": "Nivel Fácil",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Crea un programa que reciba un número y determine si es un número de Armstrong, mostrando los pasos del cálculo y el resultado final.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Escribe un programa que reciba una cadena de texto y cuente cuántas palabras tienen más de 3 caracteres, mostrando también la lista de esas palabras.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Desarrolla un programa que reciba un arreglo de números y los ordene utilizando el algoritmo de inserción, mostrando el arreglo paso a paso durante el proceso.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Crea un programa que pida al usuario un número N y genere los N primeros números de la serie de Fibonacci, mostrando cada número y la suma acumulada hasta ese punto.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Escribe un programa que reciba una lista de palabras y elimine las palabras duplicadas, mostrando la lista original y la lista final sin duplicados.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Desarrolla un programa que reciba una cadena de texto y la transforme a mayúsculas y minúsculas, mostrando el texto original y los resultados de ambas conversiones.",
+    "level": "Nivel Fácil",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Crea un programa que reciba un arreglo de números y determine cuál es el segundo número más pequeño, mostrando mensajes claros con el resultado.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Escribe un programa que reciba un número entero y genere una pirámide de números donde cada fila contiene el número de la fila repetido, mostrando claramente el patrón.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Desarrolla un programa que simule una agenda telefónica: permitir agregar, eliminar y buscar contactos, mostrando los resultados y controlando errores como buscar contactos inexistentes.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Crea un programa que reciba un número y determine si es un número primo o compuesto, mostrando los divisores en caso de ser compuesto.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Escribe un programa que reciba un número entero y genere la secuencia de factoriales desde 1 hasta ese número, mostrando el cálculo de cada factorial paso a paso.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Desarrolla un programa que reciba una lista de números y los divida en dos listas: una con números pares y otra con impares, mostrando ambas listas con mensajes claros.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Crea un programa que reciba una cadena de texto y determine cuántas veces aparece cada letra, mostrando un resumen ordenado alfabéticamente.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Escribe un programa que reciba un arreglo de números y calcule la suma de los números en posiciones pares e impares, mostrando un mensaje explicativo con los resultados.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Desarrolla un programa que simule un carrito de compras: permitir agregar productos con precio, calcular el total, aplicar un descuento y mostrar un resumen final de la compra.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Crea un programa que reciba un número entero y determine si es un número perfecto, mostrando los divisores y explicando por qué es perfecto o no.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Escribe un programa que reciba una lista de números y encuentre los dos números más cercanos entre sí, mostrando los números y la diferencia.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Desarrolla un programa que reciba un arreglo de números y calcule la suma acumulada de cada elemento, mostrando paso a paso el proceso y el resultado final.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Crea un programa que reciba un texto y reemplace todas las vocales por el carácter '*', mostrando el texto original y el texto modificado.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Escribe un programa que reciba un número entero y genere todos los números impares hasta ese número, mostrando los números en orden y un mensaje final con la cantidad de números encontrados.",
+    "level": "Nivel Fácil",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Desarrolla un programa que reciba un arreglo de números y determine el número que aparece exactamente una vez, mostrando todos los números y el número único encontrado.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Crea un programa que reciba una cadena de texto y la divida en palabras, mostrando cada palabra en una línea diferente y el total de palabras encontradas.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Escribe un programa que reciba una lista de números y calcule el promedio de los números positivos y el promedio de los números negativos por separado, mostrando ambos resultados.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Desarrolla un programa que reciba una cadena y cuente cuántos dígitos contiene, mostrando el número de dígitos y un mensaje explicativo.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Crea un programa que reciba un número entero y genere un triángulo de Pascal hasta ese número de filas, mostrando cada fila claramente.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Escribe un programa que reciba una lista de palabras y encuentre la palabra más larga y la más corta, mostrando ambas con un mensaje explicativo.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Desarrolla un programa que reciba un número entero y genere todos sus múltiplos hasta 100, mostrando cada múltiplo con un mensaje claro.",
+    "level": "Nivel Fácil",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Crea un programa que reciba un número y genere un triángulo de números piramidal donde cada fila contiene números consecutivos empezando desde 1, mostrando claramente la estructura.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Escribe un programa que reciba un arreglo de números y determine cuál es la diferencia máxima entre dos elementos consecutivos, mostrando ambos números y la diferencia.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Desarrolla un programa que reciba un número y genere la secuencia de números cuadrados hasta ese número, mostrando cada número y su cuadrado.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Crea un programa que reciba un arreglo de números y determine cuántos números son mayores que el promedio del arreglo, mostrando el promedio y los números encontrados.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Escribe un programa que reciba un número y genere un patrón de asteriscos en forma de pirámide invertida, mostrando cada línea claramente.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Desarrolla un programa que reciba una lista de palabras y ordene las palabras por la última letra de cada palabra, mostrando la lista original y la lista ordenada.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Crea un programa que reciba un arreglo de números y determine la mediana sin usar funciones predefinidas, mostrando el arreglo ordenado y la mediana calculada paso a paso.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Escribe un programa que reciba un número entero y genere un patrón de números en zigzag hasta ese número, mostrando claramente la estructura de filas y columnas.",
+    "level": "Nivel Avanzado",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Desarrolla un programa que reciba una lista de palabras y cuente cuántas empiezan y terminan con la misma letra, mostrando un resumen con las palabras que cumplen la condición.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Crea un programa que reciba un arreglo de números y elimine todos los números pares, mostrando el arreglo original y el arreglo final sin los números pares.",
+    "level": "Nivel Intermedio",
+    "author": "611-chavez"
+  },
+  {
+    "text": "Escribe un programa que reciba un número entero y genere su tabla de multiplicar invertida (de N*10 hasta N*1), mostrando cada operación claramente.",
+    "level": "Nivel Fácil",
+    "author": "611-chavez"
+  }
+]
